@@ -1,6 +1,6 @@
-# Un rincón en Velaris
+# unrinconenvelaris
 
-Red social y foro privado para un club de lectura. Sus integrantes pueden compartir sus lecturas, gestionar su biblioteca y organizar las quedadas mensuales.
+**Un rincón en Velaris** es una red social y foro privado para un club de lectura. Sus integrantes pueden compartir sus lecturas, gestionar su biblioteca y organizar las quedadas mensuales.
 
 ## Tecnologías
 
@@ -17,10 +17,10 @@ Red social y foro privado para un club de lectura. Sus integrantes pueden compar
 
 ## Ejecutar el backend
 
-Crea una base de datos llamada `velaris` en MySQL y configura las credenciales mediante variables de entorno:
+Crea una base de datos llamada `unrinconenvelaris` en MySQL y configura las credenciales mediante variables de entorno:
 
 ```bash
-export DB_URL='jdbc:mysql://localhost:3306/velaris'
+export DB_URL='jdbc:mysql://localhost:3306/unrinconenvelaris'
 export DB_USERNAME='tu_usuario'
 export DB_PASSWORD='tu_contraseña'
 cd backend

@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "velaris-frontend": {
+    "unrinconenvelaris": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -64,10 +64,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "velaris-frontend:build:production"
+              "buildTarget": "unrinconenvelaris:build:production"
             },
             "development": {
-              "buildTarget": "velaris-frontend:build:development"
+              "buildTarget": "unrinconenvelaris:build:development"
             }
           },
           "defaultConfiguration": "development"

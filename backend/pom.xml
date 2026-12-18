@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>org.example</groupId>
-    <artifactId>velaris</artifactId>
+    <artifactId>unrinconenvelaris</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>velaris</name>
-    <description>velaris</description>
+    <name>unrinconenvelaris</name>
+    <description>Un rincón en Velaris</description>
     <url/>
     <licenses>
         <license/>

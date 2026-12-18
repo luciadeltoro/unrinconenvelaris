@@ -1,5 +1,5 @@
 {
-  "name": "velaris-frontend",
+  "name": "unrinconenvelaris",
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
@@ -7,7 +7,7 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:velaris-frontend": "node dist/velaris-frontend/server/server.mjs"
+    "serve:ssr:unrinconenvelaris": "node dist/unrinconenvelaris/server/server.mjs"
   },
   "private": true,
   "packageManager": "npm@11.21.3",
