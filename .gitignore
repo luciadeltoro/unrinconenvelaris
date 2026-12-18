@@ -1,39 +1,30 @@
-HELP.md
 target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
-frontend/node_modules/
-frontend/.angular/
-frontend/dist/
+node_modules/
+dist/
+.angular/
+.idea/
+.vscode/
+*.log
 .env
+application-local.properties
+
 .env.*
 !.env.example
-
-### STS ###
-.apt_generated
+HELP.md
+.mvn/wrapper/maven-wrapper.jar
+build/
+.apt_generated/
 .classpath
 .factorypath
 .project
-.settings
+.settings/
 .springBeans
-.sts4-cache
-
-### IntelliJ IDEA ###
-.idea
+.sts4-cache/
 *.iws
 *.iml
 *.ipr
-
-### NetBeans ###
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
 /.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-### VS Code ###
-.vscode/
